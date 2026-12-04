@@ -1,0 +1,1119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1f4b">
+  <title>NRB World Summit 2026 — Event checklist</title>
+  <meta name="description" content="The working checklist for NRB World Summit 2026, 28–29 December at Sheraton Dhaka.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <style>
+    @property --progress {
+      syntax: "<angle>";
+      inherits: false;
+      initial-value: 0deg;
+    }
+
+    :root {
+      color-scheme: light;
+      --navy: #0a1931;
+      --navy-soft: #172a49;
+      --gold: #c9a227;
+      --gold-light: #f5d67b;
+      --paper: #faf7f0;
+      --surface: #fffdf8;
+      --raised: #f5f0e5;
+      --line: #e9e1d0;
+      --ink: #1d2737;
+      --secondary: #596172;
+      --muted: #747b86;
+      --green: #237a4b;
+      --green-bg: #edf4eb;
+      --amber: #80621a;
+      --amber-bg: #f8f0d9;
+      --red: #994c43;
+      --red-bg: #f8eeea;
+      --radius: 14px;
+      --ease: cubic-bezier(.22, 1, .36, 1);
+      font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); }
+    button, input, select, textarea { font: inherit; }
+    button { color: inherit; }
+    button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 3px solid rgba(201, 162, 39, .55);
+      outline-offset: 2px;
+    }
+    .shell { max-width: 1440px; margin: 0 auto; padding: 0 40px 72px; }
+    .masthead {
+      height: 72px; display: flex; align-items: center; justify-content: space-between;
+      color: #fff; position: relative; z-index: 1;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+    .brand-mark {
+      width: 38px; height: 38px; border: 1px solid rgba(245, 214, 123, .72);
+      display: grid; place-items: center; color: var(--gold-light); font-family: "Playfair Display", Georgia, serif;
+      font-size: 19px; border-radius: 9px;
+    }
+    .brand-name { font-size: 16px; font-weight: 600; letter-spacing: .01em; }
+    .masthead-note { color: #c7d0de; font-size: 14px; }
+    .hero {
+      position: relative; overflow: hidden; color: white; background: var(--navy);
+      margin: 0 calc((min(100vw, 1440px) - 100vw) / 2);
+      padding: 0 max(40px, calc((100vw - 1360px) / 2)) 42px;
+    }
+    .hero::after {
+      content: ""; position: absolute; width: 1px; height: 94px; background: var(--gold);
+      right: 15.5%; top: 0; opacity: .8;
+    }
+    .hero-main {
+      max-width: 1360px; margin: 0 auto; min-height: 322px; display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(345px, 430px); gap: 72px; align-items: center;
+    }
+    .eyebrow {
+      color: var(--gold-light); font-size: 13px; font-weight: 600; letter-spacing: .1em;
+      text-transform: uppercase; margin: 0 0 17px;
+    }
+    h1 {
+      max-width: 720px; margin: 0; font-family: "Playfair Display", Georgia, serif;
+      font-size: clamp(48px, 6vw, 76px); line-height: .99; font-weight: 400; letter-spacing: -.025em;
+    }
+    .tagline {
+      margin: 16px 0 0; color: var(--gold-light); font-size: 19px; font-weight: 500;
+      letter-spacing: .12em;
+    }
+    .hero-meta { margin: 26px 0 0; display: flex; flex-wrap: wrap; gap: 10px 24px; color: #d7dfeb; font-size: 16px; }
+    .hero-meta span { display: inline-flex; align-items: center; gap: 8px; }
+    .hero-meta svg { width: 19px; height: 19px; color: var(--gold-light); flex: 0 0 auto; }
+    .hero-caption { margin: 15px 0 0; color: #aebbd0; font-size: 15px; }
+    .countdown-panel {
+      border: 1px solid rgba(255,255,255,.19); border-radius: var(--radius);
+      padding: 24px; background: rgba(255,255,255,.035);
+    }
+    .countdown-heading { margin: 0 0 19px; color: #d7dfeb; font-size: 15px; font-weight: 500; }
+    .countdown { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .time-unit { min-width: 0; }
+    .time-value {
+      display: block; color: #fff; font-size: clamp(26px, 3vw, 35px); line-height: 1;
+      font-variant-numeric: tabular-nums; font-weight: 500;
+    }
+    .time-label { display: block; margin-top: 9px; color: #aebbd0; font-size: 13px; }
+    .countdown-rule { margin-top: 22px; border-top: 1px solid rgba(255,255,255,.14); padding-top: 14px; color: #d7dfeb; font-size: 14px; }
+    .countdown-rule b { color: var(--gold-light); font-weight: 500; }
+    .overview {
+      max-width: 1360px; margin: -1px auto 0; position: relative; z-index: 2;
+      display: grid; grid-template-columns: minmax(275px, .92fr) minmax(0, 2.08fr); gap: 16px;
+    }
+    .progress-card, .stats-card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: 0 5px 16px rgba(17, 29, 48, .045);
+    }
+    .progress-card { padding: 23px 24px; display: flex; align-items: center; gap: 22px; }
+    .progress-ring {
+      --progress: 0deg;
+      width: 110px; height: 110px; flex: 0 0 auto; border-radius: 50%;
+      background: conic-gradient(var(--gold) var(--progress), #e9edf1 0);
+      display: grid; place-items: center; position: relative;
+    }
+    .progress-ring::before { content: ""; position: absolute; inset: 8px; background: white; border-radius: inherit; }
+    .ring-value { position: relative; z-index: 1; font-size: 25px; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--navy); }
+    .progress-copy { min-width: 0; }
+    .progress-copy h2 { margin: 0 0 5px; font-size: 16px; font-weight: 600; }
+    .progress-copy p { margin: 0; color: var(--secondary); font-size: 15px; }
+    .progress-counts { margin-top: 14px; display: flex; gap: 11px; flex-wrap: wrap; color: var(--muted); font-size: 13px; }
+    .progress-counts span { display: inline-flex; align-items: center; gap: 5px; }
+    .dot { width: 7px; height: 7px; display: inline-block; border-radius: 50%; background: #aeb6c1; }
+    .dot.progress { background: var(--gold); }
+    .dot.done { background: var(--green); }
+    .stats-card { display: grid; grid-template-columns: repeat(3, 1fr); align-items: stretch; padding: 19px 10px; }
+    .stat { padding: 2px 23px; border-left: 1px solid var(--line); }
+    .stat:first-child { border-left: 0; }
+    .stat-label { display: block; color: var(--secondary); font-size: 14px; }
+    .stat-value { display: block; margin-top: 10px; color: var(--navy); font-size: 28px; line-height: 1; font-weight: 500; font-variant-numeric: tabular-nums; }
+    .stat-detail { display: block; margin-top: 7px; color: var(--muted); font-size: 13px; line-height: 1.4; }
+
+    .workspace { max-width: 1360px; margin: 36px auto 0; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 18px; }
+    .section-heading h2 { margin: 0; font-size: 28px; letter-spacing: -.02em; font-weight: 500; }
+    .section-heading p { margin: 6px 0 0; color: var(--secondary); font-size: 15px; }
+    .toolbar-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .button {
+      min-height: 44px; padding: 0 16px; border: 1px solid #d5dae2; background: white;
+      border-radius: 9px; color: #243247; font-size: 15px; font-weight: 600;
+      cursor: pointer; transition: background-color .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease);
+    }
+    .button:hover { background: #f7f8fa; border-color: #bbc3ce; }
+    .button.primary { color: var(--navy); background: var(--gold); border-color: var(--gold); }
+    .button.primary:hover { background: var(--gold-light); border-color: var(--gold-light); }
+    .button.subtle { border-color: #e4dada; background: #fffafa; color: #8e3037; }
+    .button.subtle:hover { background: #fff0ef; border-color: #e9c2c1; }
+    .button svg { width: 18px; height: 18px; vertical-align: -4px; margin-right: 7px; }
+    .toolbar {
+      display: grid; grid-template-columns: minmax(190px, 1.5fr) repeat(3, minmax(132px, .72fr)) auto;
+      gap: 10px; padding: 14px; background: white; border: 1px solid var(--line);
+      border-radius: var(--radius); box-shadow: 0 2px 8px rgba(17, 29, 48, .025);
+    }
+    .field-control {
+      min-width: 0; width: 100%; height: 44px; border: 1px solid #dce1e8; border-radius: 8px;
+      background: #fff; color: var(--ink); padding: 0 12px; font-size: 15px;
+    }
+    .search-wrap { position: relative; }
+    .search-wrap svg { position: absolute; left: 13px; top: 13px; width: 18px; height: 18px; color: #59677a; pointer-events: none; }
+    .search-wrap input { padding-left: 40px; }
+    .view-toggle { display: flex; height: 44px; padding: 3px; border-radius: 9px; background: #eef0f4; }
+    .view-toggle button {
+      border: 0; padding: 0 11px; border-radius: 7px; background: transparent; color: var(--secondary);
+      font-size: 14px; font-weight: 500; cursor: pointer; white-space: nowrap;
+    }
+    .view-toggle button[aria-pressed="true"] { background: white; color: var(--navy); box-shadow: 0 1px 3px rgba(13, 30, 55, .12); }
+    .task-board { margin-top: 18px; display: grid; gap: 12px; }
+    .category-card, .person-card {
+      overflow: hidden; background: white; border: 1px solid var(--line); border-radius: var(--radius);
+      box-shadow: 0 2px 7px rgba(17, 29, 48, .025);
+    }
+    .category-head {
+      display: flex; align-items: center; gap: 16px; width: 100%; padding: 17px 20px; border: 0;
+      background: white; cursor: pointer; text-align: left;
+    }
+    .category-head:hover { background: #fafbfc; }
+    .category-chevron { width: 19px; height: 19px; color: var(--muted); flex: 0 0 auto; transition: transform .18s var(--ease); }
+    .category-card[data-open="true"] .category-chevron { transform: rotate(90deg); }
+    .category-name-wrap { min-width: 250px; flex: 0 0 285px; display: flex; align-items: center; gap: 12px; }
+    .category-icon { width: 40px; height: 40px; flex: 0 0 auto; display: grid; place-items: center; border-radius: 11px; background: #f3f5f8; color: var(--navy); }
+    .category-icon svg { width: 21px; height: 21px; stroke: currentColor; fill: none; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+    .category-copy { min-width: 0; }
+    .category-name { display: block; font-size: 16px; font-weight: 600; }
+    .category-meta { display: block; margin-top: 4px; color: var(--muted); font-size: 13px; }
+    .category-progress { height: 5px; flex: 1; background: #edf0f3; border-radius: 3px; overflow: hidden; }
+    .category-progress span { height: 100%; display: block; border-radius: inherit; background: var(--gold); transition: width .22s var(--ease); }
+    .category-count { min-width: 48px; color: var(--secondary); text-align: right; font-size: 14px; font-variant-numeric: tabular-nums; }
+    .task-list { padding: 0 16px 14px; }
+    .task-row {
+      display: grid; grid-template-columns: 124px minmax(200px, 1fr) minmax(135px, .44fr) minmax(108px, .34fr) 76px;
+      gap: 12px; align-items: center; padding: 16px 8px; border-top: 1px solid #edf0f3;
+    }
+    .status-button {
+      width: 36px; height: 36px; position: relative; display: grid; place-items: center; border: 1px solid #cfd5de;
+      background: #f3f5f7; border-radius: 50%; cursor: pointer; color: var(--muted);
+      transition: background-color .16s var(--ease), border-color .16s var(--ease), color .16s var(--ease);
+    }
+    .status-button:hover { border-color: var(--gold); }
+    .status-button.todo::after { content: ""; width: 12px; height: 12px; border: 2px solid #aeb7c3; border-radius: 50%; }
+    .status-button.in-progress { color: #755000; background: var(--amber-bg); border-color: #dfb84c; }
+    .status-button.done { color: white; background: var(--green); border-color: var(--green); }
+    .status-button svg { width: 19px; height: 19px; }
+    .task-main { min-width: 0; }
+    .task-title-line { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; }
+    .task-title { font-size: 16px; font-weight: 500; line-height: 1.45; }
+    .task-detail { display: block; margin-top: 5px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .overdue-badge { padding: 4px 8px; border-radius: 5px; background: var(--red-bg); color: var(--red); font-size: 12px; font-weight: 600; }
+    .task-deadline { color: var(--secondary); font-size: 14px; line-height: 1.45; font-variant-numeric: tabular-nums; }
+    .task-deadline small { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+    .owner-cell { min-width: 0; }
+    .owner-button {
+      max-width: 100%; min-height: 32px; border: 1px solid transparent; border-radius: 7px;
+      background: transparent; padding: 4px 7px; color: var(--secondary); text-align: left; cursor: text;
+      font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .owner-button:hover { background: #f3f5f7; border-color: #e1e5eb; }
+    .owner-input { width: 100%; min-width: 0; height: 38px; padding: 0 8px; border: 1px solid #c7d0dc; border-radius: 7px; font-size: 14px; }
+    .task-note { grid-column: 2 / 5; margin-top: -3px; }
+    .note-input { width: 100%; border: 0; border-bottom: 1px solid transparent; padding: 5px 0; background: transparent; color: var(--secondary); font-size: 13px; }
+    .note-input::placeholder { color: #8792a0; }
+    .note-input:hover, .note-input:focus { border-bottom-color: #cfd5de; }
+    .task-actions { display: flex; justify-content: end; gap: 2px; }
+    .icon-button {
+      width: 36px; height: 36px; display: grid; place-items: center; border: 1px solid transparent; border-radius: 8px;
+      background: transparent; color: #53647b; cursor: pointer;
+    }
+    .icon-button:hover { background: #eef1f5; color: var(--navy); }
+    .icon-button svg { width: 19px; height: 19px; }
+    .person-heading { display: flex; justify-content: space-between; align-items: center; padding: 18px 20px; border-bottom: 1px solid var(--line); }
+    .person-heading h3 { margin: 0; font-size: 17px; font-weight: 600; }
+    .person-heading span { color: var(--muted); font-size: 14px; }
+    .person-card .task-list { padding-top: 0; }
+    .empty-state { padding: 48px 20px; text-align: center; color: var(--secondary); font-size: 16px; }
+    .empty-state strong { display: block; margin-bottom: 5px; color: var(--ink); font-size: 19px; font-weight: 500; }
+    .footer-note { margin: 30px 0 0; display: flex; justify-content: space-between; color: var(--muted); font-size: 13px; }
+
+    .modal-backdrop {
+      position: fixed; inset: 0; z-index: 10; display: grid; place-items: center; padding: 20px;
+      background: rgba(9, 20, 39, .58);
+    }
+    .modal-backdrop[hidden] { display: none; }
+    .modal {
+      width: min(100%, 560px); max-height: min(92vh, 760px); overflow-y: auto;
+      background: white; border-radius: 16px; box-shadow: 0 24px 70px rgba(0,0,0,.24);
+    }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; padding: 22px 24px 16px; border-bottom: 1px solid var(--line); }
+    .modal-head h2 { margin: 0; font-size: 22px; font-weight: 500; }
+    .modal-close { width: 32px; height: 32px; border: 0; border-radius: 7px; background: transparent; cursor: pointer; color: var(--secondary); font-size: 22px; line-height: 1; }
+    .modal-close:hover { background: #f0f2f5; }
+    .task-form { padding: 20px 24px 24px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-field { display: grid; gap: 6px; }
+    .form-field.wide { grid-column: 1 / -1; }
+    .form-field label { color: var(--secondary); font-size: 14px; font-weight: 500; }
+    .form-field input, .form-field select, .form-field textarea {
+      width: 100%; min-height: 40px; border: 1px solid #d6dce4; border-radius: 8px;
+      background: white; color: var(--ink); padding: 9px 10px; font-size: 15px;
+    }
+    .form-field textarea { min-height: 82px; resize: vertical; }
+    .form-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 22px; }
+    .toast {
+      position: fixed; z-index: 20; right: 22px; bottom: 22px; padding: 12px 16px;
+      border-radius: 9px; color: white; background: #17202e; font-size: 15px;
+      opacity: 0; transform: translateY(8px); pointer-events: none;
+      transition: opacity .18s var(--ease), transform .18s var(--ease);
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+    .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+
+    @media (max-width: 900px) {
+      .shell { padding-left: 24px; padding-right: 24px; }
+      .hero { padding-left: 24px; padding-right: 24px; }
+      .hero-main { gap: 32px; grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); }
+      .overview { grid-template-columns: 1fr; }
+      .progress-card { min-height: 145px; }
+      .toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .search-wrap { grid-column: 1 / -1; }
+      .view-toggle { width: max-content; }
+      .task-row { grid-template-columns: minmax(116px, 124px) minmax(140px, 1fr) minmax(90px, .5fr) minmax(80px, .4fr) 76px; gap: 8px; }
+      .category-name-wrap { flex-basis: 210px; min-width: 180px; }
+    }
+    @media (max-width: 640px) {
+      .shell { padding: 0 16px 48px; }
+      .masthead { height: 60px; }
+      .masthead-note { display: none; }
+      .brand-name { white-space: nowrap; }
+      .hero { margin: 0; padding: 0 20px 25px; }
+      .hero::after { right: 12%; height: 57px; }
+      .hero-main { display: flex; flex-direction: column; align-items: stretch; gap: 26px; padding: 28px 0 0; }
+      h1 { font-size: 48px; max-width: 500px; }
+      .tagline { font-size: 16px; margin-top: 13px; }
+      .hero-meta { gap: 10px 18px; margin-top: 20px; font-size: 14px; }
+      .hero-caption { font-size: 14px; line-height: 1.5; }
+      .countdown-panel { padding: 18px; }
+      .countdown { gap: 4px; }
+      .time-value { font-size: 27px; }
+      .overview { margin-top: 12px; gap: 10px; }
+      .progress-card { padding: 18px; gap: 16px; }
+      .progress-ring { width: 88px; height: 88px; }
+      .ring-value { font-size: 21px; }
+      .progress-counts { gap: 8px; }
+      .stats-card { padding: 16px 4px; }
+      .stat { padding: 2px 10px; }
+      .stat-label { min-height: 30px; font-size: 12px; line-height: 1.4; }
+      .stat-value { margin-top: 6px; font-size: 22px; }
+      .stat-detail { font-size: 12px; line-height: 1.4; }
+      .workspace { margin-top: 30px; }
+      .section-heading { display: block; }
+      .section-heading h2 { font-size: 24px; }
+      .toolbar-actions { margin-top: 14px; }
+      .toolbar-actions .button { flex: 1; }
+      .toolbar { gap: 8px; padding: 10px; }
+      .toolbar select { min-width: 0; font-size: 13px; padding: 0 7px; }
+      .toolbar .field-control { font-size: 14px; }
+      .view-toggle { grid-column: 1 / -1; width: 100%; }
+      .view-toggle button { flex: 1; }
+      .category-head { gap: 10px; padding: 15px 13px; }
+      .category-name-wrap { flex: 1; min-width: 0; gap: 9px; }
+      .category-icon { width: 36px; height: 36px; border-radius: 10px; }
+      .category-icon svg { width: 19px; height: 19px; }
+      .category-name { font-size: 15px; }
+      .category-meta { font-size: 12px; }
+      .category-progress { display: none; }
+      .category-count { min-width: 35px; }
+      .task-list { padding: 0 10px 10px; }
+      .task-row { grid-template-columns: 120px minmax(0, 1fr) 64px; gap: 8px; padding: 14px 2px; }
+      .task-title { font-size: 15px; }
+      .task-detail { font-size: 13px; }
+      .task-main { grid-column: 2; grid-row: 1; }
+      .status-button { grid-column: 1; grid-row: 1; }
+      .task-deadline { grid-column: 2; grid-row: 2; font-size: 13px; }
+      .task-deadline small { display: inline; margin-left: 5px; }
+      .owner-cell { grid-column: 2; grid-row: 3; }
+      .owner-button { padding-left: 0; font-size: 13px; }
+      .task-actions { grid-column: 3; grid-row: 1; }
+      .task-note { grid-column: 2 / 4; grid-row: 4; margin-top: -5px; }
+      .footer-note { gap: 10px; flex-direction: column; }
+    }
+    .hero {
+      background:
+        radial-gradient(ellipse at 38% 36%, rgba(201, 162, 39, .13), transparent 43%),
+        var(--navy);
+    }
+    .hero-main { border-bottom: 1px solid rgba(245, 214, 123, .48); padding-bottom: 28px; }
+    .hero h1 {
+      background: linear-gradient(112deg, #f5d67b 8%, #c9a227 92%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .hero-meta { font-variant: small-caps; letter-spacing: .035em; }
+    .countdown-panel { border-color: rgba(245, 214, 123, .32); background: rgba(250, 247, 240, .045); }
+    .countdown-heading { font-family: "Playfair Display", Georgia, serif; font-size: 17px; }
+    .time-value { font-family: "Playfair Display", Georgia, serif; font-size: clamp(30px, 3.2vw, 40px); }
+    .time-label { font-size: 12px; letter-spacing: .04em; }
+    .countdown-rule { color: #e3dcc9; }
+    .dedication { max-width: 1360px; margin: 28px auto 24px; text-align: center; }
+    .dedication p {
+      margin: 0; color: #80621a; font-family: "Playfair Display", Georgia, serif;
+      font-size: 19px; font-style: italic; line-height: 1.5;
+    }
+    .dedication span { display: block; margin-top: 5px; color: var(--secondary); font-size: 14px; }
+    .complete-banner {
+      max-width: 1360px; margin: 0 auto 20px; padding: 18px 22px;
+      align-items: center; gap: 14px; border: 1px solid #d5bd71; border-radius: 14px;
+      background: linear-gradient(110deg, #fbf4df, #fffdf8); color: var(--navy);
+      box-shadow: 0 6px 18px rgba(111, 84, 18, .08);
+    }
+    .complete-banner:not([hidden]) { display: flex; }
+    .complete-seal {
+      width: 42px; height: 42px; display: grid; place-items: center; flex: 0 0 auto;
+      border: 1px solid #d5bd71; border-radius: 50%; color: #85691f; background: #fffaf0;
+    }
+    .complete-seal svg { width: 22px; height: 22px; }
+    .complete-banner strong { display: block; font-family: "Playfair Display", Georgia, serif; font-size: 19px; font-weight: 500; }
+    .complete-banner small { display: block; margin-top: 3px; color: var(--secondary); font-size: 14px; }
+    .progress-card, .stats-card, .category-card, .person-card {
+      background: var(--surface); border-color: var(--line); border-radius: 16px;
+      box-shadow: 0 5px 18px rgba(52, 43, 26, .055);
+    }
+    .progress-ring {
+      background: conic-gradient(from -90deg, var(--gold-light) 0deg, var(--gold) var(--progress), #eee8dc var(--progress), #eee8dc 360deg);
+      transition: background .5s var(--ease);
+    }
+    .progress-ring::before { background: var(--surface); }
+    .ring-value, .stat-value { font-family: "Playfair Display", Georgia, serif; }
+    .ring-value { font-size: 29px; font-weight: 500; }
+    .stat-value { color: var(--navy); font-size: 31px; }
+    .progress-copy h2, .section-heading h2, .category-name, .person-heading h3, .modal-head h2 {
+      font-family: "Playfair Display", Georgia, serif;
+    }
+    .progress-copy h2 { font-size: 19px; font-weight: 500; }
+    .section-heading h2 { font-size: 30px; }
+    .category-card { position: relative; border-top: 2px solid #d4bd78; transition: box-shadow .2s var(--ease), transform .2s var(--ease); }
+    .category-head { background: var(--surface); }
+    .category-head:hover { background: #fffaf0; }
+    .category-icon { background: #f6f0df; color: #725b22; }
+    .category-progress { height: 4px; background: #eee8dc; }
+    .category-progress span { background: linear-gradient(90deg, #f5d67b, #c9a227); }
+    .category-count { color: #725b22; }
+    .task-row {
+      border-top-color: #eee9dd;
+      transition: background-color .18s var(--ease), box-shadow .18s var(--ease), transform .18s var(--ease);
+    }
+    .task-row:hover { position: relative; z-index: 1; background: #fffaf0; box-shadow: 0 4px 12px rgba(80, 63, 23, .065); transform: translateY(-2px); }
+    .status-button {
+      width: auto; min-width: 116px; height: 36px; display: inline-flex; justify-content: center;
+      gap: 7px; padding: 0 11px; border: 1px solid #e4e0d7; border-radius: 20px;
+      color: #5e6570; background: #f2f1ed; font-size: 12px; font-weight: 600;
+    }
+    .status-button:hover { border-color: #c9a227; background: #f9f4e7; }
+    .status-button.todo::after { display: none; }
+    .status-button.in-progress { color: #755c1d; background: #f7efd9; border-color: #e8d49b; }
+    .status-button.done { color: #376344; background: #edf4eb; border-color: #d3e2d1; }
+    .status-button.done .status-symbol { color: #a98620; }
+    .status-symbol { width: 17px; height: 17px; display: grid; place-items: center; flex: 0 0 auto; }
+    .status-symbol svg { width: 17px; height: 17px; stroke-dasharray: 24; stroke-dashoffset: 0; }
+    .status-button.todo .status-symbol { width: 12px; height: 12px; border: 1.5px solid #9298a0; border-radius: 50%; }
+    .status-button.just-completed .status-symbol svg { animation: check-draw .42s var(--ease) both; }
+    .status-button.just-completed { animation: done-glint .48s var(--ease) both; }
+    @keyframes check-draw { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+    @keyframes done-glint { 50% { box-shadow: 0 0 0 4px rgba(201, 162, 39, .17); } }
+    .owner-button { color: #685c3e; }
+    .owner-button:hover { background: #f8f2e5; border-color: #e8ddc1; }
+    .icon-button:hover { background: #f6f0df; color: #725b22; }
+    .button {
+      min-height: 46px; border-color: #e4dcc8; background: #fffdf8;
+      box-shadow: 0 2px 6px rgba(52, 43, 26, .045);
+    }
+    .button:hover { background: #fbf6ea; border-color: #d8c788; }
+    .button.primary {
+      color: #17233a; background: linear-gradient(112deg, #f5d67b, #c9a227);
+      border-color: #c9a227; box-shadow: 0 3px 9px rgba(143, 111, 28, .18);
+    }
+    .button.primary:hover { color: #101d35; background: linear-gradient(112deg, #f8df98, #d6b43b); border-color: #c9a227; }
+    .button.subtle { color: #79554a; background: transparent; border-color: transparent; box-shadow: none; }
+    .button.subtle:hover { color: #765022; background: #f7f0e2; border-color: #eadfc4; }
+    .field-control { border-color: #e2dccf; background: #fffefa; }
+    .field-control:focus { border-color: #c9a227; }
+    .view-toggle { background: #f0ebdf; }
+    .view-toggle button[aria-pressed="true"] { color: #604d1c; background: #fffdf8; box-shadow: 0 1px 4px rgba(71, 57, 22, .14); }
+    .overdue-badge { color: #8d4a3e; background: #f7eeea; }
+    .modal { background: var(--surface); }
+    .form-field input, .form-field select, .form-field textarea { border-color: #e2dccf; background: #fffefa; }
+    .toast { background: var(--navy); }
+    @media (max-width: 640px) {
+      .hero-main { border-bottom: 1px solid rgba(245, 214, 123, .48); padding-bottom: 22px; }
+      .dedication { margin: 22px auto 18px; padding: 0 4px; }
+      .dedication p { font-size: 17px; }
+      .dedication span { font-size: 13px; }
+      .complete-banner { padding: 14px; }
+      .complete-banner strong { font-size: 17px; }
+      .category-card { border-top-width: 2px; }
+      .status-button { min-width: 112px; padding: 0 8px; font-size: 12px; }
+      .status-symbol, .status-symbol svg { width: 15px; height: 15px; }
+      .task-row:hover { transform: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+    }
+    @media print {
+      @page { margin: 14mm; }
+      body { background: white; color: #111; }
+      .shell { max-width: none; padding: 0; }
+      .masthead { height: auto; padding: 0 0 12px; color: #111; }
+      .brand-mark { color: #8a6900; border-color: #8a6900; }
+      .masthead-note, .hero-caption { color: #444; }
+      .hero { margin: 0; padding: 10px 0 16px; color: #111; background: white; border-bottom: 2px solid #c9a227; }
+      .hero::after { display: none; }
+      .hero-main { min-height: 0; grid-template-columns: 1fr 320px; gap: 20px; }
+      .hero h1 { color: #111; font-size: 42px; }
+      .tagline, .eyebrow, .hero-meta svg, .countdown-rule b { color: #745a07; }
+      .hero-meta, .hero-caption, .countdown-heading, .countdown-rule, .time-label { color: #333; }
+      .time-value { color: #111; }
+      .countdown-panel { border-color: #ccc; background: white; }
+      .overview { margin: 12px 0 0; grid-template-columns: 1fr 2fr; }
+      .progress-card, .stats-card, .category-card, .person-card { box-shadow: none; break-inside: avoid; }
+      .workspace { margin-top: 22px; }
+      .toolbar, .toolbar-actions, .task-actions, .footer-note { display: none !important; }
+      .task-board { gap: 8px; }
+      .category-card[data-open="false"] .task-list { display: block !important; }
+      .category-head { padding: 10px 12px; }
+      .task-list { display: block !important; }
+      .task-row { break-inside: avoid; grid-template-columns: 120px minmax(180px, 1fr) 135px 120px; }
+      .owner-button { padding: 0; border: 0; color: #111; }
+      .note-input { border: 0; padding: 0; color: #111; }
+      .person-card { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <section class="hero">
+    <div class="shell">
+      <header class="masthead">
+        <a class="brand" href="#" aria-label="NRB World Summit 2026 home">
+          <span class="brand-mark" aria-hidden="true">N</span>
+          <span class="brand-name">NRB World Summit 2026</span>
+        </a>
+        <span class="masthead-note">Event operations</span>
+      </header>
+      <div class="hero-main">
+        <div>
+          <p class="eyebrow">The global NRB gathering</p>
+          <h1>NRB World<br>Summit 2026</h1>
+          <p class="tagline">THINK BANGLADESH</p>
+          <div class="hero-meta">
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="5" width="17" height="16" rx="2"/><path d="M7.5 3v4M16.5 3v4M3.5 10h17"/></svg>
+              28–29 December 2026
+            </span>
+            <span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              Sheraton Dhaka, Bangladesh
+            </span>
+          </div>
+          <p class="hero-caption">Day 1: 500 Bangladeshi business leaders &amp; NRB Chamber programme · Day 2: NRBs only</p>
+        </div>
+        <div class="countdown-panel" aria-label="Countdown to 28 December 2026">
+          <p class="countdown-heading">Countdown to opening day</p>
+          <div class="countdown" id="countdown">
+            <div class="time-unit"><span class="time-value" data-time="days">—</span><span class="time-label">Days</span></div>
+            <div class="time-unit"><span class="time-value" data-time="hours">—</span><span class="time-label">Hours</span></div>
+            <div class="time-unit"><span class="time-value" data-time="minutes">—</span><span class="time-label">Minutes</span></div>
+            <div class="time-unit"><span class="time-value" data-time="seconds">—</span><span class="time-label">Seconds</span></div>
+          </div>
+          <div class="countdown-rule">Two days in Dhaka <b>·</b> 1,000+ global NRB delegates</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <main class="shell">
+    <section class="dedication" aria-label="Prepared for">
+      <p>Prepared with respect for Enamul Haque Enam, Managing Editor</p>
+      <span>— Nazmul</span>
+    </section>
+    <div class="complete-banner" id="complete-banner" role="status" hidden>
+      <span class="complete-seal" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m5 12 4 4L19 6"/></svg>
+      </span>
+      <span><strong>All tasks complete — ready for the Summit</strong><small>Every detail is in place for 28 December</small></span>
+    </div>
+    <section class="overview" aria-label="Summit progress overview">
+      <div class="progress-card">
+        <div class="progress-ring" id="progress-ring" role="img" aria-label="0% complete">
+          <span class="ring-value" id="progress-percent">0%</span>
+        </div>
+        <div class="progress-copy">
+          <h2>Summit readiness</h2>
+          <p id="progress-total">0 of 76 tasks complete</p>
+          <div class="progress-counts">
+            <span><i class="dot done"></i><b id="done-count">0</b> done</span>
+            <span><i class="dot progress"></i><b id="active-count">0</b> in progress</span>
+            <span><i class="dot"></i><b id="todo-count">76</b> not started</span>
+          </div>
+        </div>
+      </div>
+      <div class="stats-card" aria-label="Deadline statistics">
+        <div class="stat"><span class="stat-label">Due this week</span><strong class="stat-value" id="due-week">0</strong><span class="stat-detail">Next 7 days</span></div>
+        <div class="stat"><span class="stat-label">Overdue</span><strong class="stat-value" id="overdue-count">0</strong><span class="stat-detail">Needs attention</span></div>
+        <div class="stat"><span class="stat-label">Next deadline</span><strong class="stat-value" id="next-deadline" style="font-size:22px">—</strong><span class="stat-detail" id="next-deadline-task">No upcoming deadlines</span></div>
+      </div>
+    </section>
+
+    <section class="workspace" aria-labelledby="checklist-heading">
+      <div class="section-heading">
+        <div>
+          <h2 id="checklist-heading">Event checklist</h2>
+          <p>One shared view of the work, owners, and deadlines</p>
+        </div>
+        <div class="toolbar-actions">
+          <button type="button" class="button" id="export-button" title="Export the current checklist as CSV">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 17v3h14v-3"/></svg>Export CSV
+          </button>
+          <button type="button" class="button" id="print-button" title="Print the checklist">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/><path d="M7 14h10v7H7z"/></svg>Print
+          </button>
+          <button type="button" class="button subtle" id="reset-button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 12a9 9 0 1 0 2.64-6.36L3 8"/><path d="M3 3v5h5"/></svg>Reset progress
+          </button>
+          <button type="button" class="button primary" id="add-button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add task
+          </button>
+        </div>
+      </div>
+
+      <div class="toolbar" role="search">
+        <label class="search-wrap">
+          <span class="sr-only">Search tasks</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg>
+          <input class="field-control" id="search-input" type="search" placeholder="Search tasks, notes or owners">
+        </label>
+        <label><span class="sr-only">Filter by category</span><select class="field-control" id="category-filter"><option value="all">All categories</option></select></label>
+        <label><span class="sr-only">Filter by status</span><select class="field-control" id="status-filter">
+          <option value="all">All statuses</option><option value="todo">To do</option><option value="in-progress">In progress</option><option value="done">Done</option><option value="overdue">Overdue</option>
+        </select></label>
+        <label><span class="sr-only">Sort tasks</span><select class="field-control" id="sort-filter"><option value="category">Sort: category</option><option value="deadline">Sort: deadline</option></select></label>
+        <div class="view-toggle" role="group" aria-label="Checklist view">
+          <button type="button" data-view="category" aria-pressed="true">By category</button>
+          <button type="button" data-view="person" aria-pressed="false">By person</button>
+        </div>
+      </div>
+      <div class="task-board" id="task-board" aria-live="polite"></div>
+    </section>
+    <footer class="footer-note"><span>NRB World Summit 2026 · Dhaka, Bangladesh</span><span>Changes are saved in this browser</span></footer>
+  </main>
+
+  <div class="modal-backdrop" id="task-modal" hidden>
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-head"><h2 id="modal-title">Add a task</h2><button class="modal-close" type="button" id="modal-close" aria-label="Close dialog">×</button></div>
+      <form class="task-form" id="task-form">
+        <input type="hidden" name="id">
+        <div class="form-grid">
+          <div class="form-field wide"><label for="form-title">Task</label><input id="form-title" name="title" required maxlength="160" autocomplete="off"></div>
+          <div class="form-field"><label for="form-category">Category</label><select id="form-category" name="category" required></select></div>
+          <div class="form-field"><label for="form-deadline">Deadline</label><input id="form-deadline" name="deadline" type="date"></div>
+          <div class="form-field"><label for="form-owner">Owner</label><input id="form-owner" name="owner" maxlength="80" autocomplete="off"></div>
+          <div class="form-field"><label for="form-status">Status</label><select id="form-status" name="status"><option value="todo">Not started</option><option value="in-progress">In progress</option><option value="done">Done</option></select></div>
+          <div class="form-field wide"><label for="form-detail">Detail</label><textarea id="form-detail" name="detail" maxlength="300"></textarea></div>
+          <div class="form-field wide"><label for="form-note">Notes / remarks</label><textarea id="form-note" name="note" maxlength="1000"></textarea></div>
+        </div>
+        <div class="form-actions"><button type="button" class="button" id="cancel-button">Cancel</button><button type="submit" class="button primary">Save task</button></div>
+      </form>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const STORAGE_KEY = "nrb-world-summit-2026-checklist-v1";
+    const categories = [
+      { name: "Venue & Logistics", tasks: [
+        ["Confirm Sheraton Dhaka hall booking, both days", 5, "Confirm the booking, capacity, and event-day terms."],
+        ["Finalize hall seating plan (500+)", 15, "Set seating zones and circulation for the Day 1 audience."],
+        ["Stage, backdrop, sound, lighting, LED screen/projector", 20, "Confirm production requirements and technical checks."],
+        ["Catering, lunch, tea/coffee, snacks (both days)", 20, "Agree menus, quantities, service times, and dietary needs."],
+        ["Parking arrangement", 22, "Confirm guest parking capacity and arrival flow."],
+        ["Security & entry management", 24, "Agree access points, guest checks, and on-site coverage."],
+        ["Power backup / generator check", 24, "Test backup power against the event production load."],
+        ["Registration desk, help desk & signage", 26, "Map the desk layout and directional sign locations."],
+        ["Photography/videography positions", 26, "Agree camera positions that keep aisles and views clear."],
+        ["Final venue walkthrough + rehearsal", 27, "Walk the full guest journey and test the event setup."]
+      ]},
+      { name: "Invitation & Registration", tasks: [
+        ["Finalize Day-1 invitee list (500 BD businessmen)", 8, "Review the invitee list and confirm contact details."],
+        ["Finalize NRB guest list (Day 1 + Day 2)", 8, "Consolidate NRB guests and their attendance days."],
+        ["Invitation card design & print", 12, "Approve the final invitation artwork and print quantity."],
+        ["Send invitations (email + physical/WhatsApp)", 15, "Send invitations through each guest’s preferred channel."],
+        ["RSVP tracking & confirmation calls", 20, "Record responses and follow up on outstanding invitations."],
+        ["Registration form / Google Form", 10, "Collect the attendee details needed for registration."],
+        ["ID card design", 12, "Prepare a readable badge layout for delegate categories."],
+        ["ID card print + lanyard / badge holder", 24, "Print the approved badges and prepare lanyards."],
+        ["Welcome kit / gift bag", 26, "Confirm kit contents, quantities, and assembly."],
+        ["Registration list print (for desk)", 27, "Prepare the latest attendee list for the check-in team."]
+      ]},
+      { name: "Programme & Agenda", tasks: [
+        ["Day 1 agenda finalize (28 Dec)", 10, "Confirm session order, timing, and transitions."],
+        ["Day 2 agenda finalize (29 Dec)", 10, "Confirm NRB sessions and award ceremony timing."],
+        ["Chief guest, special guests & speakers, confirm", 15, "Record confirmations, titles, and arrival requirements."],
+        ["Session chairs / panelists, confirm", 15, "Confirm participants and share session details."],
+        ["MC / anchor booking", 18, "Confirm the host and share the programme outline."],
+        ["Cultural programme (if any)", 18, "Confirm whether a performance is included and its requirements."],
+        ["Printed programme leaflet / agenda card", 24, "Prepare print-ready agenda details for both days."],
+        ["Rehearsal with MC & speakers", 27, "Run through stage cues, timing, and speaker transitions."]
+      ]},
+      { name: "Awards", tasks: [
+        ["Award categories finalize", 5, "Agree award names and selection criteria."],
+        ["Awardee list finalize (crest list)", 10, "Approve awardee names and confirm spelling."],
+        ["Crest design finalize", 12, "Approve the final crest artwork and engraving details."],
+        ["Crest order (awardees + buffer)", 15, "Place the order for confirmed awardees and a reserve."],
+        ["Certificate design", 12, "Approve certificate wording, names, and layout."],
+        ["Certificate print", 20, "Print the approved certificates and verify each copy."],
+        ["Framing, certificates / crests", 24, "Prepare and label the award items for presentation."],
+        ["Award presentation sequence & script", 24, "Set the stage order and presenter hand-offs."],
+        ["Awardee invitation & attendance confirmation", 20, "Invite awardees and confirm attendance."],
+        ["Award moment arrangement (photo + video)", 27, "Plan the award hand-off and capture positions."]
+      ]},
+      { name: "Souvenir Book", tasks: [
+        ["Souvenir book design (cover + inside layout)", 10, "Prepare the cover and interior pages for review."],
+        ["Collect messages (chief guest, chairman, president, sir)", 12, "Request and track the agreed leadership messages."],
+        ["Awardee profiles for the book", 15, "Collect approved biographies and photographs."],
+        ["Collect sponsor ads", 15, "Gather sponsor artwork and confirm print specifications."],
+        ["Final content proof-check", 18, "Check names, copy, image quality, and page order."],
+        ["Print souvenir book", 24, "Send the approved file to print and verify delivery."],
+        ["Distribution plan", 27, "Plan quantities and hand-out points across both days."]
+      ]},
+      { name: "Branding & Publicity", tasks: [
+        ["Summit logo, banner & backdrop design", 12, "Finalize the event identity and production artwork."],
+        ["Standee / roll-up banner / X-banner", 20, "Confirm artwork, quantities, and placement."],
+        ["NRB member flyers (105), finish", 20, "Complete the member flyers and verify final copies."],
+        ["Social media, Facebook page + event page", "ongoing", "Keep event information and updates current."],
+        ["Press release (before event)", 22, "Prepare and approve the pre-event announcement."],
+        ["Media invitation (press / TV / online)", 22, "Send event details and confirm media attendance."],
+        ["Photography & videography team booking", 18, "Confirm the crew, coverage, and delivery expectations."],
+        ["Live streaming (Facebook / YouTube)", 26, "Test the stream setup, connection, and event links."],
+        ["Post-event press release + photos", 29, "Prepare a recap and select approved event photographs."]
+      ]},
+      { name: "Hospitality", tasks: [
+        ["NRB guest arrival list (flights, dates)", 18, "Collect arrival and departure details for NRB guests."],
+        ["Airport pickup & drop arrangement", 22, "Coordinate transport times with confirmed flight details."],
+        ["Hotel accommodation for NRB guests", 18, "Confirm room bookings and guest stay dates."],
+        ["Transport for guests (hotel to venue)", 24, "Plan guest transfers and communicate pickup times."],
+        ["Guest gift / souvenir for NRBs", 24, "Confirm the guest gift, quantity, and handover plan."]
+      ]},
+      { name: "Budget & Finance", tasks: [
+        ["Budget estimate (all costs)", 5, "Compile expected costs across event workstreams."],
+        ["Sponsors, title sponsor, co-sponsors", 12, "Track sponsor outreach, commitments, and deliverables."],
+        ["Sponsor logos collection", 15, "Collect approved logo files for event materials."],
+        ["Registration fee collection (if any)", 20, "Confirm the fee approach and track receipts if applicable."],
+        ["Payment tracking, vendors & Sheraton", "ongoing", "Maintain a record of vendor and venue payments."],
+        ["Final accounts after event", 31, "Reconcile event expenses and prepare the final accounts."]
+      ]},
+      { name: "Team & Coordination", tasks: [
+        ["Organizing committee + sub-committees", 5, "Confirm committee roles and workstream leads."],
+        ["Volunteers, number, duty roster, briefing", 26, "Set volunteer coverage, assignments, and briefing details."],
+        ["Coordination WhatsApp group", 5, "Set up the working group and share coordination details."],
+        ["Weekly progress meeting", "ongoing", "Review workstream progress and record action owners."],
+        ["Contingency plan", 26, "Document fallback arrangements for key event dependencies."],
+        ["Day-1 final checklist review (27 Dec evening)", 27, "Review remaining Day 1 actions with the organizing team."]
+      ]},
+      { name: "Post-Event", tasks: [
+        ["Thank-you letters / emails", 30, "Prepare acknowledgements for guests and contributors."],
+        ["Photo & video distribution", 30, "Share approved event media with the intended recipients."],
+        ["Press coverage compilation", 31, "Collect links and copies of event coverage."],
+        ["Feedback collection", 31, "Gather attendee feedback and summarize key responses."],
+        ["Final report + accounts", 31, "Complete the event report and consolidated accounts."]
+      ]}
+    ];
+
+    const makeId = () => "task-" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 8);
+    const deadlineValue = (day) => day === "ongoing" ? "ongoing" : `2026-12-${String(day).padStart(2, "0")}`;
+    const initialTasks = categories.flatMap((category, categoryIndex) => category.tasks.map(([title, day, detail], taskIndex) => ({
+      id: `base-${categoryIndex}-${taskIndex}`,
+      category: category.name,
+      title,
+      detail,
+      deadline: deadlineValue(day),
+      status: "todo",
+      owner: "",
+      note: ""
+    })));
+    const validStatuses = new Set(["todo", "in-progress", "done"]);
+    let tasks = loadTasks();
+    let activeView = "category";
+    let toastTimer;
+    let justCompletedTaskId = null;
+
+    function loadTasks() {
+      try {
+        const stored = localStorage.getItem(STORAGE_KEY);
+        if (!stored) return structuredClone(initialTasks);
+        const parsed = JSON.parse(stored);
+        if (!Array.isArray(parsed) || parsed.some(task => !task || typeof task.id !== "string" || typeof task.title !== "string" || !validStatuses.has(task.status))) {
+          throw new Error("Saved checklist data is not valid.");
+        }
+        return parsed.map(task => ({
+          id: task.id, category: String(task.category || categories[0].name),
+          title: task.title, detail: String(task.detail || ""), deadline: String(task.deadline || "ongoing"),
+          status: task.status, owner: String(task.owner || ""), note: String(task.note || "")
+        }));
+      } catch (error) {
+        console.error("Could not load the saved checklist:", error);
+        return structuredClone(initialTasks);
+      }
+    }
+    function saveTasks() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(tasks));
+      } catch (error) {
+        console.error("Could not save the checklist:", error);
+        showToast("Could not save changes in this browser");
+      }
+    }
+    function escapeHTML(value) {
+      return String(value).replace(/[&<>"']/g, char => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[char]));
+    }
+    function todayISO() {
+      const now = new Date();
+      return `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+    }
+    function isOverdue(task) {
+      return task.status !== "done" && task.deadline !== "ongoing" && task.deadline < todayISO();
+    }
+    function formatDeadline(value) {
+      if (value === "ongoing") return "Ongoing";
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(value)) return "No deadline";
+      const date = new Date(`${value}T12:00:00`);
+      return new Intl.DateTimeFormat("en", { day: "numeric", month: "short" }).format(date);
+    }
+    function statusLabel(status) {
+      return status === "done" ? "Done" : status === "in-progress" ? "In progress" : "Not started";
+    }
+    function taskStatusIcon(status) {
+      if (status === "done") return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>';
+      if (status === "in-progress") return '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 5h4v14H7zM14 5h4v14h-4z"/></svg>';
+      return '<span class="sr-only">Not started</span>';
+    }
+    const categoryIcons = {
+      "Venue & Logistics": '<path d="M4 20h16M6 20V5l6-2 6 2v15"/><path d="M9 8h1m4 0h1m-6 4h1m4 0h1m-4 8v-4h2v4"/>',
+      "Invitation & Registration": '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/>',
+      "Programme & Agenda": '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4m8-4v4M4 10h16m-12 4h3m-3 3h7"/>',
+      "Awards": '<path d="M8 4h8v4a4 4 0 0 1-8 0V4Z"/><path d="M8 6H5v2a4 4 0 0 0 4 4m7-6h3v2a4 4 0 0 1-4 4m-3 0v4m-4 4h8m-7-4h6v4H9z"/>',
+      "Souvenir Book": '<path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v17H6.5A2.5 2.5 0 0 1 4 17.5z"/><path d="M4 16a2 2 0 0 1 2-2h14M8 7h8m-8 3h6"/>',
+      "Branding & Publicity": '<path d="M4 14V9a2 2 0 0 1 2-2h3l8-3v15l-8-3H6a2 2 0 0 1-2-2Z"/><path d="m9 16 1.5 5H7l-1-4m14-9 2-2m-2 9 2 2"/>',
+      "Hospitality": '<rect x="4" y="7" width="16" height="14" rx="2"/><path d="M9 7V5a3 3 0 0 1 6 0v2m-11 5h16m-10 0v2h4v-2"/>',
+      "Budget & Finance": '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18m-13 5h4"/>',
+      "Team & Coordination": '<path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+      "Post-Event": '<path d="M4 4v16h17"/><path d="m7 14 4-4 4 3 6-7"/>'
+    };
+    function currentFilters() {
+      const query = document.getElementById("search-input").value.trim().toLowerCase();
+      const category = document.getElementById("category-filter").value;
+      const status = document.getElementById("status-filter").value;
+      const sort = document.getElementById("sort-filter").value;
+      return { query, category, status, sort };
+    }
+    function matchesFilters(task, filters) {
+      const matchesQuery = !filters.query || [task.title, task.detail, task.category, task.owner, task.note].some(value => value.toLowerCase().includes(filters.query));
+      const matchesCategory = filters.category === "all" || task.category === filters.category;
+      const matchesStatus = filters.status === "all" ||
+        (filters.status === "overdue" ? isOverdue(task) :
+          filters.status === "todo" ? task.status === "todo" : task.status === filters.status);
+      return matchesQuery && matchesCategory && matchesStatus;
+    }
+    function taskRow(task) {
+      const deadlineSub = task.deadline === "ongoing" ? "No fixed date" : "";
+      return `<article class="task-row" data-task-id="${escapeHTML(task.id)}">
+        <button type="button" class="status-button ${task.status}${task.id === justCompletedTaskId ? " just-completed" : ""}" data-action="cycle" aria-label="Status: ${statusLabel(task.status)}. Change status" title="Change status"><span class="status-symbol">${taskStatusIcon(task.status)}</span><span class="status-text">${statusLabel(task.status)}</span></button>
+        <div class="task-main">
+          <div class="task-title-line"><span class="task-title">${escapeHTML(task.title)}</span>${isOverdue(task) ? '<span class="overdue-badge">Overdue</span>' : ""}</div>
+          ${task.detail ? `<span class="task-detail">${escapeHTML(task.detail)}</span>` : ""}
+        </div>
+        <div class="task-deadline">${escapeHTML(formatDeadline(task.deadline))}${deadlineSub ? `<small>${deadlineSub}</small>` : ""}</div>
+        <div class="owner-cell"><button type="button" class="owner-button" data-action="owner" aria-label="Assign owner">${task.owner ? escapeHTML(task.owner) : "＋ Assign owner"}</button></div>
+        <div class="task-actions">
+          <button type="button" class="icon-button" data-action="edit" aria-label="Edit ${escapeHTML(task.title)}" title="Edit task"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4Z"/></svg></button>
+          <button type="button" class="icon-button" data-action="delete" aria-label="Delete ${escapeHTML(task.title)}" title="Delete task"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2m3 0-1 14H6L5 6m4 4v6m6-6v6"/></svg></button>
+        </div>
+        <div class="task-note"><input class="note-input" data-action="note" type="text" maxlength="1000" value="${escapeHTML(task.note)}" placeholder="Add a note or remark" aria-label="Notes for ${escapeHTML(task.title)}"></div>
+      </article>`;
+    }
+    function renderCategoryView(filtered) {
+      const sort = document.getElementById("sort-filter").value;
+      const filterCategory = document.getElementById("category-filter").value;
+      const categoriesToRender = filterCategory === "all" ? categories.map(category => category.name) : [filterCategory];
+      const openBefore = new Map([...document.querySelectorAll(".category-card")].map(card => [card.dataset.category, card.dataset.open]));
+      return categoriesToRender.map(name => {
+        const wholeGroup = tasks.filter(task => task.category === name);
+        const group = filtered.filter(task => task.category === name);
+        if (!group.length) return "";
+        const ordered = [...group].sort((a, b) => sort === "deadline" ? a.deadline.localeCompare(b.deadline) || a.title.localeCompare(b.title) : tasks.indexOf(a) - tasks.indexOf(b));
+        const completed = wholeGroup.filter(task => task.status === "done").length;
+        const progress = wholeGroup.length ? completed / wholeGroup.length * 100 : 0;
+        const opened = openBefore.has(name) ? openBefore.get(name) === "true" : true;
+        return `<section class="category-card" data-category="${escapeHTML(name)}" data-open="${opened}">
+          <button type="button" class="category-head" data-action="toggle-category" aria-expanded="${opened}">
+            <svg class="category-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+            <span class="category-name-wrap">
+              <span class="category-icon" aria-hidden="true"><svg viewBox="0 0 24 24">${categoryIcons[name] || categoryIcons["Venue & Logistics"]}</svg></span>
+              <span class="category-copy"><span class="category-name">${escapeHTML(name)}</span><span class="category-meta">${group.length === wholeGroup.length ? wholeGroup.length : `${group.length} of ${wholeGroup.length}`} tasks</span></span>
+            </span>
+            <span class="category-progress" aria-hidden="true"><span style="width:${progress}%"></span></span>
+            <span class="category-count">${completed}/${wholeGroup.length}</span>
+          </button>
+          ${opened ? `<div class="task-list">${ordered.map(taskRow).join("")}</div>` : ""}
+        </section>`;
+      }).join("");
+    }
+    function renderPersonView(filtered) {
+      const sort = document.getElementById("sort-filter").value;
+      const people = new Map();
+      filtered.forEach(task => {
+        const owner = task.owner.trim() || "Unassigned";
+        if (!people.has(owner)) people.set(owner, []);
+        people.get(owner).push(task);
+      });
+      return [...people.entries()].sort((a, b) => a[0] === "Unassigned" ? 1 : b[0] === "Unassigned" ? -1 : a[0].localeCompare(b[0]))
+        .map(([owner, group]) => {
+          const ordered = [...group].sort((a, b) => sort === "deadline" ? a.deadline.localeCompare(b.deadline) || a.title.localeCompare(b.title) : categories.findIndex(c => c.name === a.category) - categories.findIndex(c => c.name === b.category));
+          const complete = group.filter(task => task.status === "done").length;
+          return `<section class="person-card"><header class="person-heading"><h3>${escapeHTML(owner)}</h3><span>${complete} of ${group.length} done</span></header><div class="task-list">${ordered.map(taskRow).join("")}</div></section>`;
+        }).join("");
+    }
+    function updateOverview() {
+      const total = tasks.length;
+      const done = tasks.filter(task => task.status === "done").length;
+      const active = tasks.filter(task => task.status === "in-progress").length;
+      const percent = total ? Math.round(done / total * 100) : 0;
+      document.getElementById("progress-percent").textContent = `${percent}%`;
+      document.getElementById("progress-ring").style.setProperty("--progress", `${percent * 3.6}deg`);
+      document.getElementById("progress-ring").setAttribute("aria-label", `${percent}% complete`);
+      document.getElementById("progress-total").textContent = `${done} of ${total} tasks complete`;
+      document.getElementById("done-count").textContent = done;
+      document.getElementById("active-count").textContent = active;
+      document.getElementById("todo-count").textContent = total - done - active;
+      const today = todayISO();
+      const now = new Date(`${today}T00:00:00`);
+      const weekEnd = new Date(now);
+      weekEnd.setDate(now.getDate() + 7);
+      const weekEndISO = `${weekEnd.getFullYear()}-${String(weekEnd.getMonth() + 1).padStart(2, "0")}-${String(weekEnd.getDate()).padStart(2, "0")}`;
+      const datedOpen = tasks.filter(task => task.status !== "done" && task.deadline !== "ongoing");
+      document.getElementById("due-week").textContent = datedOpen.filter(task => task.deadline >= today && task.deadline <= weekEndISO).length;
+      document.getElementById("overdue-count").textContent = datedOpen.filter(isOverdue).length;
+      const next = datedOpen.filter(task => task.deadline >= today).sort((a, b) => a.deadline.localeCompare(b.deadline))[0];
+      document.getElementById("next-deadline").textContent = next ? formatDeadline(next.deadline) : "—";
+      document.getElementById("next-deadline-task").textContent = next ? next.title : "No upcoming deadlines";
+      document.getElementById("complete-banner").hidden = total === 0 || done !== total;
+    }
+    function render() {
+      const filters = currentFilters();
+      const filtered = tasks.filter(task => matchesFilters(task, filters));
+      const board = document.getElementById("task-board");
+      board.innerHTML = filtered.length
+        ? (activeView === "category" ? renderCategoryView(filtered) : renderPersonView(filtered))
+        : '<div class="empty-state"><strong>No matching tasks</strong>Try changing the filters or search terms</div>';
+      justCompletedTaskId = null;
+      updateOverview();
+    }
+    function initSelects() {
+      const categorySelects = [document.getElementById("category-filter"), document.getElementById("form-category")];
+      categories.forEach(category => {
+        const option = document.createElement("option");
+        option.value = category.name;
+        option.textContent = category.name;
+        categorySelects[0].append(option.cloneNode(true));
+        categorySelects[1].append(option);
+      });
+    }
+    function showToast(message) {
+      const toast = document.getElementById("toast");
+      toast.textContent = message;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2300);
+    }
+    function openModal(task) {
+      const modal = document.getElementById("task-modal");
+      const form = document.getElementById("task-form");
+      form.reset();
+      form.elements.id.value = task ? task.id : "";
+      form.elements.title.value = task ? task.title : "";
+      form.elements.category.value = task ? task.category : categories[0].name;
+      form.elements.deadline.value = task && task.deadline !== "ongoing" ? task.deadline : "";
+      form.elements.owner.value = task ? task.owner : "";
+      form.elements.status.value = task ? task.status : "todo";
+      form.elements.detail.value = task ? task.detail : "";
+      form.elements.note.value = task ? task.note : "";
+      document.getElementById("modal-title").textContent = task ? "Edit task" : "Add a task";
+      modal.hidden = false;
+      form.elements.title.focus();
+    }
+    function closeModal() {
+      document.getElementById("task-modal").hidden = true;
+      document.getElementById("add-button").focus();
+    }
+
+    initSelects();
+    document.getElementById("task-form").addEventListener("submit", event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      const id = form.elements.id.value;
+      const deadline = form.elements.deadline.value || "ongoing";
+      const values = {
+        title: form.elements.title.value.trim(),
+        category: form.elements.category.value,
+        deadline,
+        owner: form.elements.owner.value.trim(),
+        status: form.elements.status.value,
+        detail: form.elements.detail.value.trim(),
+        note: form.elements.note.value.trim()
+      };
+      if (!values.title) return;
+      if (id) {
+        const index = tasks.findIndex(task => task.id === id);
+        if (index !== -1) tasks[index] = { ...tasks[index], ...values };
+      } else {
+        tasks.push({ id: makeId(), ...values });
+      }
+      saveTasks();
+      closeModal();
+      render();
+      showToast(id ? "Task updated" : "Task added");
+    });
+    document.getElementById("task-board").addEventListener("click", event => {
+      const button = event.target.closest("[data-action]");
+      if (!button) return;
+      const row = button.closest("[data-task-id]");
+      if (button.dataset.action === "toggle-category") {
+        const card = button.closest(".category-card");
+        card.dataset.open = card.dataset.open === "true" ? "false" : "true";
+        button.setAttribute("aria-expanded", card.dataset.open);
+        const list = card.querySelector(".task-list");
+        if (card.dataset.open === "false") list.remove();
+        else card.insertAdjacentHTML("beforeend", `<div class="task-list">${tasks.filter(task => task.category === card.dataset.category && matchesFilters(task, currentFilters())).map(taskRow).join("")}</div>`);
+        return;
+      }
+      if (!row) return;
+      const task = tasks.find(item => item.id === row.dataset.taskId);
+      if (!task) return;
+      if (button.dataset.action === "cycle") {
+        task.status = task.status === "todo" ? "in-progress" : task.status === "in-progress" ? "done" : "todo";
+        justCompletedTaskId = task.status === "done" ? task.id : null;
+        saveTasks();
+        render();
+      } else if (button.dataset.action === "edit") openModal(task);
+      else if (button.dataset.action === "delete") {
+        if (!confirm(`Delete “${task.title}”? This cannot be undone.`)) return;
+        tasks = tasks.filter(item => item.id !== task.id);
+        saveTasks();
+        render();
+        showToast("Task deleted");
+      } else if (button.dataset.action === "owner") {
+        const input = document.createElement("input");
+        input.className = "owner-input";
+        input.type = "text";
+        input.maxLength = 80;
+        input.value = task.owner;
+        input.placeholder = "Name";
+        input.setAttribute("aria-label", `Owner for ${task.title}`);
+        button.replaceWith(input);
+        input.focus();
+        input.select();
+        let saved = false;
+        const saveOwner = () => {
+          if (saved) return;
+          saved = true;
+          task.owner = input.value.trim();
+          saveTasks();
+          render();
+        };
+        input.addEventListener("blur", saveOwner);
+        input.addEventListener("keydown", keyEvent => {
+          if (keyEvent.key === "Enter") { keyEvent.preventDefault(); input.blur(); }
+          if (keyEvent.key === "Escape") { input.value = task.owner; input.blur(); }
+        });
+      }
+    });
+    document.getElementById("task-board").addEventListener("change", event => {
+      if (!event.target.matches('[data-action="note"]')) return;
+      const row = event.target.closest("[data-task-id]");
+      const task = tasks.find(item => item.id === row.dataset.taskId);
+      if (task) { task.note = event.target.value.trim(); saveTasks(); }
+    });
+    document.getElementById("task-board").addEventListener("keydown", event => {
+      if (event.target.matches('[data-action="note"]') && event.key === "Enter") {
+        event.preventDefault();
+        event.target.blur();
+      }
+    });
+    ["search-input", "category-filter", "status-filter", "sort-filter"].forEach(id => {
+      const element = document.getElementById(id);
+      element.addEventListener(id === "search-input" ? "input" : "change", render);
+    });
+    document.querySelectorAll(".view-toggle button").forEach(button => button.addEventListener("click", () => {
+      activeView = button.dataset.view;
+      document.querySelectorAll(".view-toggle button").forEach(item => item.setAttribute("aria-pressed", String(item === button)));
+      render();
+    }));
+    document.getElementById("add-button").addEventListener("click", () => openModal());
+    document.getElementById("modal-close").addEventListener("click", closeModal);
+    document.getElementById("cancel-button").addEventListener("click", closeModal);
+    document.getElementById("task-modal").addEventListener("click", event => {
+      if (event.target.id === "task-modal") closeModal();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape" && !document.getElementById("task-modal").hidden) closeModal();
+    });
+    document.getElementById("print-button").addEventListener("click", () => window.print());
+    document.getElementById("reset-button").addEventListener("click", () => {
+      if (!confirm("Reset every task status to Not started? Owners, notes, and added tasks will be kept.")) return;
+      tasks = tasks.map(task => ({ ...task, status: "todo" }));
+      saveTasks();
+      render();
+      showToast("Task statuses reset");
+    });
+    document.getElementById("export-button").addEventListener("click", () => {
+      const headers = ["Category", "Task", "Detail", "Deadline", "Status", "Owner", "Notes", "Overdue"];
+      const rows = tasks.map(task => [task.category, task.title, task.detail, task.deadline === "ongoing" ? "Ongoing" : task.deadline, statusLabel(task.status), task.owner, task.note, isOverdue(task) ? "Yes" : "No"]);
+      const csv = [headers, ...rows].map(row => row.map(value => `"${String(value).replace(/"/g, '""')}"`).join(",")).join("\r\n");
+      const blob = new Blob(["\ufeff" + csv], { type: "text/csv;charset=utf-8" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "nrb-world-summit-2026-checklist.csv";
+      document.body.appendChild(link);
+      link.click();
+      setTimeout(() => {
+        URL.revokeObjectURL(link.href);
+        link.remove();
+      }, 1000);
+    });
+    function updateCountdown() {
+      const target = new Date("2026-12-28T00:00:00+06:00").getTime();
+      const remaining = Math.max(0, target - Date.now());
+      const seconds = Math.floor(remaining / 1000);
+      const values = {
+        days: Math.floor(seconds / 86400),
+        hours: Math.floor(seconds % 86400 / 3600),
+        minutes: Math.floor(seconds % 3600 / 60),
+        seconds: seconds % 60
+      };
+      Object.entries(values).forEach(([unit, value]) => {
+        document.querySelector(`[data-time="${unit}"]`).textContent = unit === "days" ? String(value) : String(value).padStart(2, "0");
+      });
+    }
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+    render();
+  </script>
+</body>
+</html>
